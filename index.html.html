@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Мій СТО</title>
+<style>
+    body, html {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        font-family: Arial, sans-serif;
+    }
+    .hero {
+        /* Фон с фото + затемнение */
+        background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('site.jpg.jpg') center/cover no-repeat;
+        height: 100vh;
+        display: flex;
+        align-items: center;       /* по вертикали */
+        justify-content: flex-start; /* по горизонтали слева */
+        padding-left: 50px;        /* отступ слева */
+        color: white;
+        text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+        flex-direction: column;
+    }
+    h1 { font-size: 48px; margin: 0; }
+    p { font-size: 24px; margin: 10px 0 0 0; }
+    button {
+        margin-top: 20px;
+        padding: 12px 30px;
+        font-size: 18px;
+        background-color: #ff4d4d;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+    button:hover { background-color: #ff1a1a; }
+</style>
+</head>
+<body>
+    <div class="hero">
+        <h1>Професійний ремонт авто</h1>
+        <p>Швидко, надійно, доступно</p>
+        <button onclick="alert('Дякуємо, ми зателефонуємо!')">Записатися</button>
+    </div>
+</body>
+</html>
